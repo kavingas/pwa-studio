@@ -9,7 +9,7 @@ headers:
       inline: "text/html; charset=utf-8"
     content-security-policy:
       resolver: inline
-      inline: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://assets.adobedtm.com https://analytics.adobe.com https://cm.everesttech.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https: https://aa.adobe.com https://cm.everesttech.net; connect-src 'self' https://analytics.adobe.com https://adobedc.net https://*.omtrdc.net https://dpm.demdex.net https://cm.everesttech.net; frame-src 'self' https://dpm.demdex.net; font-src 'self' data:; object-src 'none';"
+      inline: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://assets.adobedtm.com https://analytics.adobe.com https://cm.everesttech.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https: https://aa.adobe.com https://cm.everesttech.net; connect-src 'self' https://analytics.adobe.com https://adobedc.net https://commerce.adobedc.net https://*.omtrdc.net https://dpm.demdex.net https://cm.everesttech.net https://commerce.adobe.io; frame-src 'self' https://dpm.demdex.net; font-src 'self' data:; object-src 'none';"
     x-content-type-options:
       resolver: inline
       inline: "nosniff"
